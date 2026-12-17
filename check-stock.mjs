@@ -10,8 +10,8 @@ const list = (value, fallback) =>
     .map((s) => s.trim())
     .filter(Boolean);
 
-const PLANS = list(process.env.PLANS, "vps-2027-model4,vps-2027-model3");
-const DATACENTERS = list(process.env.DATACENTERS, "GRA,SBG,EU-WEST-RBX");
+const PLANS = list(process.env.PLANS, "vps-2027-model4,vps-2027-model3,vps-2027-model2");
+const DATACENTERS = list(process.env.DATACENTERS, "SBG");
 // STOCK_OS, not OS: Windows already defines OS=Windows_NT.
 const OS = (process.env.STOCK_OS || "linux").toLowerCase();
 if (!["linux", "windows"].includes(OS)) {
